@@ -1,0 +1,34 @@
+graph LR
+    START(["🕵️ OSINT Tool"]) --> MENU{"اختر نوع البحث"}
+    MENU -->|1| USR["🔍 بحث اسم مستخدم"]
+    MENU -->|2| EML["📧 تحليل بريد"]
+    MENU -->|3| DOM["🌐 معلومات نطاق"]
+    MENU -->|4| BRK["⚠️ فحص تسريب"]
+    
+    USR --> USR1["إدخال الاسم"]
+    USR1 --> USR2["فحص 11+ منصة"]
+    USR2 --> USR3["عرض النتائج"]
+    USR3 --> RESULT1["FOUND / NOT FOUND"]
+    
+    EML --> EML1["إدخال البريد"]
+    EML1 --> EML2["تحليل المزود"]
+    EML1 --> EML3["التحقق من الصيغة"]
+    EML2 --> EML4["Gmail / Yahoo / Outlook"]
+    
+    DOM --> DOM1["إدخال النطاق"]
+    DOM1 --> DOM2["DNS Lookup"]
+    DOM2 --> DOM3["A / NS / MX / TXT"]
+    DOM2 --> DOM4["SSL Certificate"]
+    
+    BRK --> BRK1["إدخال البريد"]
+    BRK1 --> BRK2["HIBP API"]
+    BRK2 --> BRK3["نتائج"]
+    BRK3 --> BRK4A["✅ آمن"]
+    BRK3 --> BRK4B["❌ مسرّب"]
+    
+    style START fill:#9900ff,color:#fff
+    style MENU fill:#6600cc,color:#fff
+    style USR fill:#3366ff,color:#fff
+    style EML fill:#00cc66,color:#fff
+    style DOM fill:#ff9900,color:#fff
+    style BRK fill:#ff3300,color:#fff

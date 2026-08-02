@@ -1,0 +1,19 @@
+graph TB
+    START(["📥 بدء التثبيت"]) --> STEP1["1️⃣ pkg update -y"]
+    STEP1 --> STEP2["2️⃣ تثبيت الحزم الأساسية<br/>python, curl, wget, nmap"]
+    STEP2 --> STEP3["3️⃣ تثبيت مكتبات Python<br/>requests, bs4, phonenumbers"]
+    STEP3 --> STEP4["4️⃣ نسخ الملفات<br/>cp to ~/neural-toolkit"]
+    STEP4 --> STEP5["5️⃣ إنشاء اختصار<br/>alias neuraltk"]
+    STEP5 --> DONE(["✅ جاهز للاستخدام!"])
+    DONE --> LAUNCH["اكتب: neuraltk"]
+    LAUNCH --> MENU["📋 القائمة الرئيسية"]
+    
+    style START fill:#00ff00,color:#000
+    style STEP1 fill:#3399ff,color:#fff
+    style STEP2 fill:#3399ff,color:#fff
+    style STEP3 fill:#3399ff,color:#fff
+    style STEP4 fill:#3399ff,color:#fff
+    style STEP5 fill:#3399ff,color:#fff
+    style DONE fill:#00cc66,color:#fff
+    style LAUNCH fill:#ff9900,color:#fff
+    style MENU fill:#6600cc,color:#fff

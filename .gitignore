@@ -1,0 +1,29 @@
+# Neural Toolkit .gitignore
+
+# Generated files
+*.enc
+*.decrypted
+*.log
+
+# Backup files
+backups/
+archive_*.tar.gz
+
+# Password files
+neural_passwords.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Termux specific
+termux-files/
+
+# Node modules (if added later)
+node_modules/
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+venv/
